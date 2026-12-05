@@ -1,0 +1,29 @@
+# Kaydedilen videolar ve arşiv önbelleği
+kayitlar/
+*.mp4
+*.mkv
+
+# Kullanıcıya özel yerel ayarlar, günlükler ve geçici tarayıcı profili
+ayarlar.json
+*.log
+*.log.*
+.dummy_tarayici_profili/
+
+# Python derleme ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+*.spec
+*.zip
+
+# İşletim sistemi ve editör dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
